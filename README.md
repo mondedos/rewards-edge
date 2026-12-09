@@ -37,6 +37,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 # 3. Ejecútalo:
 .\edge_streak.ps1
+```
 
 # Tarea programada EdgeStreak (Windows)
 
